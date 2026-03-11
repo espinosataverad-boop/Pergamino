@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuestra historia</title><style>
+
+body{
+margin:0;
+padding:0;
+display:flex;
+flex-direction:column;
+align-items:center;
+
+background-image:url("fondo.jpg");
+background-size:cover;
+background-position:center;
+
+font-family:serif;
+min-height:100vh;
+}
+
+/* botón música */
+
+.music-btn{
+margin-top:30px;
+padding:12px 25px;
+
+border:none;
+border-radius:25px;
+
+background:#5b4ab3;
+color:white;
+
+font-size:16px;
+cursor:pointer;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.25);
+
+transition:transform 0.2s;
+}
+
+.music-btn:hover{
+transform:scale(1.05);
+}
+
+/* pergamino */
+
+.pergamino{
+margin-top:40px;
+margin-bottom:80px;
+
+width:90%;
+max-width:850px;
+
+animation:fade 1.5s ease;
+}
+
+.pergamino img{
+width:100%;
+height:auto;
+
+border-radius:12px;
+
+box-shadow:0 25px 60px rgba(0,0,0,0.35);
+}
+
+/* animación */
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(-40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+</style></head><body><button class="music-btn" onclick="playMusic()">
+🎵 Para Ti
+</button><audio id="song">
+<source src="cancion.mp3" type="audio/mpeg">
+</audio><div class="pergamino">
+<img src="pergamino.png">
+</div><script>
+
+function playMusic(){
+
+var music = document.getElementById("song");
+music.play();
+
+}
+
+</script></body>
+</html>
